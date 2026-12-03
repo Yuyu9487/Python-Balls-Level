@@ -1,0 +1,94 @@
+{
+    "effects": [
+        {
+            "name": "smallSpawn",
+            "duration": 0.5,
+            "effectType": "ripple",
+            "value": 6.0,
+            "color": [255, 255, 255, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "lower"
+        },
+        {
+            "name": "bigSpawn",
+            "duration": 0.8,
+            "effectType": "ripple",
+            "value": 16.0,
+            "color": [255, 255, 255, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "lower"
+        },
+        {
+            "name": "collision",
+            "duration": 0.25,
+            "effectType": "ripple",
+            "value": 5.0,
+            "color": [255, 255, 255, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "lower"
+        },
+        {
+            "name": "collisionText",
+            "duration": 0.25,
+            "effectType": "text",
+            "value": 6.0,
+            "color": [255, 255, 255, 255],
+            "text": "HIT!",
+            "valueGardient": "upper",
+            "colorGardient": "upper"
+        },
+        {
+            "name": "playerDamageCollision",
+            "duration": 0.25,
+            "effectType": "ripple",
+            "value": 5.0,
+            "color": [255, 0, 0, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "lower"
+        },
+        {
+            "name": "playerDamageText",
+            "duration": 0.25,
+            "effectType": "text",
+            "value": 6.0,
+            "color": [255, 0, 0, 255],
+            "text": "OCH!",
+            "valueGardient": "upper",
+            "colorGardient": "upper"
+        },
+        {
+            "name": "sprintArrow0",
+            "duration": 1.0,
+            "effectType": "outwardArrow",
+            "value": 1.5,
+            "color": [255, 255, 0, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "upper"
+        },
+        {
+            "name": "bigSprintArrow",
+            "duration": 2.0,
+            "effectType": "outwardArrow",
+            "value": 3.0,
+            "color": [255, 0, 0, 255],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": "upper"
+        },
+        {
+            "name": "03ripple",
+            "duration": 0.5,
+            "effectType": "ripple",
+            "value": 22.0,
+            "color": [0, 0, 255, 128],
+            "text": "",
+            "valueGardient": "upper",
+            "colorGardient": ""
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "name": "Level 1",
+    "description": "THE BEGINNING",
+    "background": "backgrounds/level1.png",
+    "width": 100,
+    "height": 100,
+    "walls": [],
+    "waves": [
+        {
+            "id": 0,
+            "name": "Wave 1",
+            "enemies": [
+                {
+                    "id": 0,
+                    "count": 1
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "name": "Wave 2",
+            "enemies": [
+                {
+                    "id": 0,
+                    "count": 2
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Wave 3",
+            "enemies": [
+                {
+                    "id": 0,
+                    "count": 2
+                },
+                {
+                    "id": 1,
+                    "count": 1
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Wave 4",
+            "enemies": [
+                {
+                    "id": 0,
+                    "count": 3
+                },
+                {
+                    "id": 1,
+                    "count": 2
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Wave 5",
+            "enemies": [
+                {
+                    "id": 2,
+                    "count": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "levels": [
+        {
+            "path": "level/level_1.json"
+        },
+        {
+            "path": "level/level_2.json"
+        }
+    ]
+}

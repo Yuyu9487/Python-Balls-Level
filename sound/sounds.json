@@ -1,0 +1,45 @@
+{
+    "sounds": [
+        {
+            "name": "collisionHit",
+            "path": "sound/heavyHit1.mp3",
+            "volume": 0.8
+        },
+        {
+            "name": "sprint",
+            "path": "sound/sprint1.mp3",
+            "volume": 0.8
+        },
+        {
+            "name": "airSprint",
+            "path": "sound/air_sprint.mp3",
+            "volume": 0.5
+        },
+        {
+            "name": "smoothSprint",
+            "path": "sound/smooth_sprint.mp3",
+            "volume": 0.5
+        },
+        {
+            "name": "heal",
+            "path": "sound/heal.mp3",
+            "volume": 0.5
+        },
+        {
+            "name": "nextLevel",
+            "path": "sound/boom_next3.mp3",
+            "volume": 0.5
+        },
+        {
+            "name": "smallSpawn",
+            "path": "sound/boom1.mp3",
+            "volume": 0.5
+        }
+    ],
+    "musics":[
+        {
+            "name": "music1",
+            "path": "sound/Music1.mp3"
+        }
+    ]
+}

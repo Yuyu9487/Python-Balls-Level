@@ -1,0 +1,33 @@
+{
+    "type": "falseLoop",
+    "children": [
+        {
+            "type": "setDestination"
+        },
+        {
+            "type": "moveAction",
+            "multiple": 1.0
+        },
+        {
+            "type": "progressive",
+            "children": [
+                {
+                    "type": "timeCountDown",
+                    "time": 0.5
+                },
+                {
+                    "type": "buffOtherAuraAction",
+                    "r": 20.0,
+                    "buffType": "speed",
+                    "value": 1.25,
+                    "duration": 0.5,
+                    "sameTeam": true
+                },
+                {
+                    "type": "effectAction",
+                    "effectName": "03ripple"
+                }
+            ]
+        }
+    ]
+}

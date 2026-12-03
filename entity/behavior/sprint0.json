@@ -1,0 +1,44 @@
+{
+    "type": "progressive",
+    "children": [
+        {
+            "type": "timeCountDown",
+            "time": 1.5
+        },
+        {
+            "type": "effectAction",
+            "effectName": "sprintArrow0"
+        },
+        {
+            "type": "timeCountDown",
+            "time": 0.5
+        },
+        {
+            "type": "playSoundAction",
+            "soundName": "airSprint"
+        },
+        {
+            "type": "timeCountDown",
+            "time": 0.5
+        },
+        {
+            "type": "setDestination"
+        },
+        {
+            "type": "base",
+            "children": [
+                {
+                    "type": "falseLoop",
+                    "children": [
+                        {
+                            "type": "sprintWithDistanceAction"
+                        }
+                    ]
+                },
+                {
+                    "type": "destinationDistanceCountDown"
+                }
+            ]
+        }
+    ]
+}

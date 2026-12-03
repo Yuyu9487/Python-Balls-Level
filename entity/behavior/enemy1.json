@@ -1,0 +1,34 @@
+{
+    "type": "progressive",
+    "children": [
+        {
+            "type": "base",
+            "children":[
+                {
+                    "type": "falseLoop",
+                    "children": [
+                        {
+                            "type": "setDestination"
+                        },
+                        {
+                            "type": "moveAction",
+                            "multiple": 1.0
+                        }
+                    ]
+                },
+                {
+                    "type": "timeCountDown",
+                    "time": 0.5
+                }
+            ]
+        },
+        {
+            "type": "sprintAction",
+            "multiple": 1.0
+        },
+        {
+            "type": "playSoundAction",
+            "soundName": "smoothSprint"
+        }
+    ]
+}

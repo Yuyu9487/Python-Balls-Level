@@ -1,0 +1,90 @@
+{
+    "type": "progressive",
+    "children":[
+        {
+            "type": "base",
+            "children": [
+                {
+                    "type": "falseLoop",
+                    "children": [
+                        {
+                            "type": "setDestination"
+                        },
+                        {
+                            "type": "moveAction",
+                            "multiple": 1.0
+                        }
+                    ]
+                },
+                {
+                    "type": "timeCountDown",
+                    "time": 2.0
+                }
+            ]
+        },
+        {
+            "type": "spawnEntityActionNode",
+            "entityID": 0
+        },
+        {
+            "type": "base",
+            "children": [
+                {
+                    "type": "falseLoop",
+                    "children": [
+                        {
+                            "type": "setDestination"
+                        },
+                        {
+                            "type": "moveAction",
+                            "multiple": 1.0
+                        }
+                    ]
+                },
+                {
+                    "type": "timeCountDown",
+                    "time": 2.0
+                }
+            ]
+        },
+        {
+            "type": "timeCountDown",
+            "time": 0.5
+        },
+        {
+            "type": "effectAction",
+            "effectName": "bigSprintArrow"
+        },
+        {
+            "type": "timeCountDown",
+            "time": 0.5
+        },
+        {
+            "type": "playSoundAction",
+            "soundName": "airSprint"
+        },
+        {
+            "type": "timeCountDown",
+            "time": 0.5
+        },
+        {
+            "type": "setDestination"
+        },
+        {
+            "type": "base",
+            "children": [
+                {
+                    "type": "falseLoop",
+                    "children": [
+                        {
+                            "type": "sprintWithDistanceAction"
+                        }
+                    ]
+                },
+                {
+                    "type": "destinationDistanceCountDown"
+                }
+            ]
+        }
+    ]
+}

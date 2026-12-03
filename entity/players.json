@@ -1,0 +1,18 @@
+{
+    "players": [
+        {
+            "id": 0,
+            "name": "white",
+            "team": 0,
+            "health": 5,
+            "r": 2,
+            "speed": 10,
+            "sprintSpeedMultiple": 12,
+            "damage": 1,
+            "knockBack": 1.5,
+            "mass": 1.5,
+            "color": [255, 255, 255, 255],
+            "lastTime": 5.0
+        }
+    ]
+}
